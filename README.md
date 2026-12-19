@@ -173,7 +173,7 @@ This delivery repository is intended to keep **`main` only** for the client hand
 
 ## Support and development
 
-**Developed and managed by [Studio Elemento](https://studioelemento.com).**
+**Developed and managed by [Studio Elemento].**
 
 For updates, hosting, or feature work (e.g. CMS, SEO tooling, admin), contact your Studio Elemento project lead.
 
